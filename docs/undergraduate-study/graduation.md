@@ -11,8 +11,6 @@ order: 10
 - 学生需要达到该专业本科毕业的所有要求。
 - **游泳技能达标测试**达标、**劳动教育学时**修满32学时。
 
-> 注：若因学业诚信问题受记过以上处分或两次警告/严重警告处分，需在毕业9个月后或最长学习年限届满前3个月内申请学位。
-
 建议登录[教学信息服务网](http://i.sjtu.edu.cn/)查询[个人修业情况](https://i.sjtu.edu.cn/xjyj/xsxyqk_ckXsXyxxHtmlView.html)，确认是否满足本专业培养计划要求。如有疑问可联系教务处[注册与学务中心](https://jwc.sjtu.edu.cn/bmsz/jwcjs/zcyxwzx.htm)咨询。
 
 ### 辅修专业
